@@ -1,6 +1,10 @@
 # Paths
 fish_add_path -U $HOME/.local/bin
 
+if test -d "$HOME/.cargo/bin"
+    fish_add_path -U $HOME/.cargo/bin
+end
+
 # Disable fish greeting
 set -g fish_greeting
 
