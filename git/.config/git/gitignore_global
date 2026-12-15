@@ -30,3 +30,6 @@ terraform.tfstate
 
 # lvm coverage file
 lcov.info
+
+# local settings for .claude
+.claude/settings.local.json
